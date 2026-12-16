@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color: #101a33;
+    background-image: linear-gradient(rgba(16, 26, 51, 0.45), rgba(16, 26, 51, 0.55)), url('../img/portifolio.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+header,
+footer {
+    background-color: rgba(16, 26, 51, 0.92);
+    color: white;
+    padding: 10px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+header img {
+    height: 44px;
+    width: auto;
+    border-radius: 8px;
+}
+
+footer {
+    margin-top: auto;
+}
+
+nav {
+    background-color: rgba(39, 67, 214, 0.94);
+    padding: 12px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 4px 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    width: 90%;
+    margin: 28px auto;
+    padding: 26px;
+    background-color: rgba(240, 243, 250, 0.90);
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #2743d6;
+    margin-top: 0;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.card {
+    background-color: white;
+    width: 360px;
+    max-width: 100%;
+    padding: 16px;
+    border-radius: 10px;
+    border-top: 6px solid #ff7a45;
+    box-sizing: border-box;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(16, 26, 51, 0.10);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: #2743d6;
+    margin: 6px 0 10px;
+}
